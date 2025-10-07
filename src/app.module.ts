@@ -1,5 +1,7 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { Produto } from './produto/entities/entity';
+import { ProdutoModule } from './produto/produto.module';
 
 @Module({
   imports: [
@@ -10,10 +12,11 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       username: 'root',
       password: 'root',
       database: 'db_drogaria_viva_bem',
-      entities: [],
+      entities: [Produto],
       synchronize: true,
-      logging: true,
+      logging: false,
     }),
+    ProdutoModule,
   ],
   controllers: [],
   providers: [],
