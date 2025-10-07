@@ -1,7 +1,7 @@
 import { HttpException, HttpStatus, Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { DeleteResult, ILike, Repository } from 'typeorm';
-import { Produto } from '../entities/entity';
+import { Produto } from '../entities/produto.entity';
 
 @Injectable()
 export class ProdutoService {
